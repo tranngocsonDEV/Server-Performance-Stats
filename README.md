@@ -4,7 +4,7 @@ A bash script to analyse basic server performance stats.
 ## Getting Started
 1. **Clone the repository**
     ```
-    git clone https://github.com/tranngocsonDEV/Server-Performance-Stats
+    git clone https://github.com/tranngocsonDEV/Server-Performance-Stats.git
     cd server-performance-stats
     ```
 
